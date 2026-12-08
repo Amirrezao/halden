@@ -744,6 +744,7 @@
     z-index: 2;
   }
   .story-seg {
+    display: block;
     flex: 1;
     height: 4px;
     border-radius: 4px;
