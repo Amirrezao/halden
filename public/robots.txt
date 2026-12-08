@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /halden/account/
+Disallow: /halden/bag/
+
+Sitemap: https://amirrezao.github.io/halden/sitemap.xml
