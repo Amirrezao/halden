@@ -1,0 +1,18 @@
+{
+  "$comment": "Performance budget, checked by scripts/budget.ts in CI. Sizes are gzip KB, as GitHub Pages serves them, set about 10% above the build of December 2026 so growth is caught early. Times are lab values on a throttled mid-range phone (4x CPU, slow 4G). Raise a limit only on purpose, in its own commit.",
+  "sizes": {
+    "coreScriptKB": 4,
+    "stylesheetKB": 18,
+    "largestPageScriptKB": 38,
+    "largestHtmlKB": 14,
+    "criticalBytesPerPageKB": 66,
+    "lcpImageKB": 160,
+    "threeChunksKB": 370
+  },
+  "vitals": {
+    "lcpMs": 2500,
+    "cls": 0.1,
+    "tbtMs": 200
+  },
+  "inpMs": 150
+}

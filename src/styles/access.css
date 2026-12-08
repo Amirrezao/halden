@@ -1,0 +1,152 @@
+/*
+ * Display preferences, in the last cascade layer so they win over every component.
+ *
+ *   html.contrast-more   the visitor asked for more contrast (footer switch, or the
+ *                        device's "increase contrast" setting via prefers-contrast: more)
+ *   forced-colors        Windows contrast themes and other forced palettes: the browser
+ *                        picks the colours, so what matters is that state still shows
+ *   html.data-saver      the visitor asked to save data (footer switch, Save-Data, or
+ *                        prefers-reduced-data); the 3D scenes, prefetching and large photo
+ *                        sizes are switched off in code
+ */
+
+/* ---------------------------------------------------------------- More contrast */
+
+html.contrast-more {
+  --muted: oklch(36% 0.016 57);
+  --muted-dark: oklch(90% 0.012 80);
+  --sand-400: var(--paper);
+  --stone-300: oklch(90% 0.012 80);
+  --line: oklch(18.14% 0.0090 59.04 / .5);
+  --rule: oklch(18.14% 0.0090 59.04 / .5);
+  --rule-strong: oklch(18.14% 0.0090 59.04 / .7);
+  --track: var(--stone-300);
+  --track-alt: oklch(70% 0.02 72);
+  --accent-text: oklch(45% 0.18 31);
+}
+html.contrast-more.theme-dark {
+  --muted: oklch(88% 0.015 78);
+  --line: oklch(93.35% 0.0165 79.35 / .5);
+  --rule: oklch(93.35% 0.0165 79.35 / .5);
+  --rule-strong: oklch(93.35% 0.0165 79.35 / .7);
+  --track: oklch(93.35% 0.0165 79.35 / .35);
+  --track-alt: oklch(93.35% 0.0165 79.35 / .35);
+  --accent-text: oklch(80% 0.12 35);
+}
+html.contrast-more .dark {
+  --accent-text: oklch(80% 0.12 35);
+}
+html.contrast-more .dark :is(.on-paper, .tq-card) {
+  --accent-text: oklch(45% 0.18 31);
+  --muted: oklch(36% 0.016 57);
+}
+html.contrast-more .dark :is(.on-paper, .tq-card) .muted {
+  color: oklch(36% 0.016 57);
+}
+
+/* Frosted glass reads poorly over photos: make it solid. */
+html.contrast-more .glass {
+  background: var(--espresso);
+  color: var(--paper);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* Every chip and outline button gets a full-strength edge. */
+html.contrast-more :is(.chip, .btn-ghost, .cue-chip) {
+  border: 2px solid currentColor;
+}
+
+/* Links inside running text are underlined, so they never depend on colour alone. */
+html.contrast-more main :is(p, li, dd, td) a:not(.btn, .chip) {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* A thicker focus ring with a wider gap. */
+html.contrast-more :is(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline-width: 3px;
+  outline-offset: 3px;
+}
+
+/* -------------------------------------------------------------- Forced colours */
+
+@media (forced-colors: active) {
+  /* Pressed chips and switches would otherwise look the same as unpressed ones. */
+  .chip[aria-pressed=true],
+  .cue-chip[aria-pressed=true],
+  button[aria-pressed=true]:not(.motion-toggle, .icon-btn) {
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+    forced-color-adjust: none;
+  }
+  .chip,
+  .btn {
+    border: 1px solid ButtonText;
+  }
+  .btn-acc,
+  .btn-light {
+    border: 2px solid ButtonText;
+  }
+
+  /* The footer switches draw their knob with a gradient, which forced colours drop. */
+  .motion-toggle::after {
+    background: none;
+    border-color: ButtonText;
+    forced-color-adjust: none;
+    box-shadow: inset 4px 0 0 2px ButtonText;
+  }
+  .motion-toggle[aria-pressed=true]::after {
+    background: Highlight;
+    border-color: Highlight;
+    box-shadow: inset -4px 0 0 2px HighlightText;
+  }
+
+  /* Progress fills are background colour, which would vanish into the page. */
+  .bar-fill {
+    background: Highlight !important;
+    forced-color-adjust: none;
+  }
+
+  /* The roast phase bar spells out each phase, and its colours already meet 4.5:1. */
+  .phase-bar {
+    forced-color-adjust: none;
+    border: 1px solid CanvasText;
+  }
+
+  /* Box shadows are removed in forced colours, so the focus ring relies on outline alone. */
+  :is(a, button, input, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+  .fw-seg:focus-visible path,
+  .fw-seg:focus-visible circle {
+    stroke: Highlight;
+    stroke-width: 4;
+  }
+
+  /* Frosted labels and cards keep an edge once their tinted fill is gone. */
+  .glass,
+  .shop-card,
+  dialog {
+    border: 1px solid CanvasText;
+  }
+
+  /* Purely decorative coffee art keeps its own colours. */
+  .art {
+    forced-color-adjust: none;
+  }
+}
+
+/* ----------------------------------------------------------------- Data saver */
+
+/* Nothing to hide here: the heavy parts (3D scenes, prefetching, 1080 px photos) are
+   skipped in code. The blur on frosted glass is cheap to download but costly to draw on
+   the low-end phones that tend to ask for data saver, so it goes too. */
+html.data-saver .glass {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: oklch(18.14% 0.0090 59.04 / .8);
+}

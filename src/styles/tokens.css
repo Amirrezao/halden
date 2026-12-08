@@ -1,0 +1,114 @@
+/*
+ * Colour tokens, in OKLCH.
+ *
+ * Primitives (--espresso, --bone, --roast-*, ...) are fixed colours and look the same in
+ * both themes. Semantic tokens (--ink, --surface-raised, --rule, ...) say what a colour is
+ * for and change with the theme. Templates and rules use the semantic names, so dark mode
+ * is a set of token values instead of overrides.
+ *
+ * Sections with the .dark class are always dark panels with light text. In dark mode they
+ * keep the light theme's semantic values, so their contents read the same in both themes.
+ */
+
+/* The semantic tokens are not registered with @property: registering 15 inherited colour
+   properties made the first paint 25 to 50 ms slower on a mid-range phone, because the browser
+   then computes each one on every element. Register only the properties that need to animate. */
+
+:root {
+  color-scheme: light;
+
+  /* Primitives: espresso and paper */
+  --espresso: oklch(18.14% 0.0090 59.04);
+  --paper: oklch(95.55% 0.0099 87.47);
+  --cream: oklch(93.35% 0.0165 79.35);
+  --white: oklch(100% 0 0);
+  --sand-200: oklch(90.81% 0.0174 84.59);
+  --sand-300: oklch(88.70% 0.0204 84.59);
+  --sand-400: oklch(89.50% 0.0201 77.31);
+  --stone-300: oklch(75.90% 0.0204 72.51);
+  --stone-500: oklch(61.04% 0.0189 61.77);
+  --stone-600: oklch(47.86% 0.0171 57.30);
+  --night-950: oklch(11.80% 0.0062 52.41);
+  --night-850: oklch(16.34% 0.0080 48.21);
+  --night-750: oklch(20.95% 0.0099 52.92);
+  --night-700: oklch(24.44% 0.0131 61.96);
+
+  /* Primitives: the roast, from barely browned to second crack */
+  --roast-dry: oklch(88.04% 0.0637 88.21);
+  --roast-light: oklch(86.63% 0.0711 81.40);
+  --roast-medium: oklch(62.79% 0.1096 59.06);
+  --roast-dark: oklch(35.40% 0.0732 46.75);
+  --roast-darkest: oklch(20.49% 0.0291 48.65);
+  --crema: oklch(68.64% 0.1084 63.82);
+
+  /* Primitives: brand red and status colours */
+  --red-600: oklch(56.69% 0.1994 31.19);
+  --red-800: oklch(46.56% 0.1689 30.97);
+  --green-700: oklch(46.94% 0.0909 160.36);
+  --green-100: oklch(92.63% 0.0200 159.73);
+
+  /* Semantic tokens, light theme */
+  --ink: var(--espresso);
+  --bone: var(--paper);
+  --muted: var(--stone-600);
+  --muted-dark: var(--stone-300);
+  --accent: var(--red-600);
+  /* The accent at text size: a shade deeper on paper, a shade lighter on dark grounds. */
+  --accent-text: oklch(50.5% 0.185 31);
+  --card: oklch(98.50% 0.0041 91.45);
+  --line: oklch(18.14% 0.0090 59.04 / .12);
+  --surface-raised: var(--white);
+  --surface-paper: var(--paper);
+  --track: var(--sand-200);
+  --track-alt: var(--sand-300);
+  --rule: oklch(18.14% 0.0090 59.04 / .12);
+  --rule-strong: oklch(18.14% 0.0090 59.04 / .14);
+  --success: var(--green-700);
+  --success-soft: var(--green-100);
+  --danger: var(--red-800);
+  --header-bg: oklch(95.55% 0.0099 87.47 / .8);
+}
+
+html.theme-dark {
+  color-scheme: dark;
+  --accent-text: oklch(72% 0.15 33);
+  --ink: var(--cream);
+  --bone: var(--night-850);
+  --muted: oklch(73.98% 0.0205 72.50);
+  --card: var(--night-750);
+  --line: oklch(93.35% 0.0165 79.35 / .13);
+  --surface-raised: var(--night-700);
+  --surface-paper: var(--night-750);
+  --track: oklch(93.35% 0.0165 79.35 / .141);
+  --track-alt: oklch(93.35% 0.0165 79.35 / .141);
+  --rule: oklch(93.35% 0.0165 79.35 / .141);
+  --rule-strong: oklch(93.35% 0.0165 79.35 / .141);
+  --success: oklch(79.85% 0.1093 159.24);
+  --success-soft: oklch(79.85% 0.1093 159.24 / .161);
+  --danger: oklch(77.67% 0.1320 32.13);
+  --header-bg: oklch(19.18% 0.0102 52.85 / .82);
+}
+
+/* Dark panels keep the light theme's values in dark mode (see the note at the top). */
+html.theme-dark .dark {
+  --ink: var(--espresso);
+  --bone: var(--paper);
+  --muted: var(--stone-600);
+  --surface-raised: var(--white);
+  --surface-paper: var(--paper);
+  --track: var(--sand-200);
+  --track-alt: var(--sand-300);
+  --rule: oklch(18.14% 0.0090 59.04 / .12);
+  --rule-strong: oklch(18.14% 0.0090 59.04 / .14);
+  --success: var(--green-700);
+  --success-soft: var(--green-100);
+  --danger: var(--red-800);
+}
+
+/* Accent text on dark panels, and back to the deep shade on paper cards inside them. */
+.dark {
+  --accent-text: oklch(72% 0.15 33);
+}
+.dark :is(.on-paper, .tq-card) {
+  --accent-text: oklch(50.5% 0.185 31);
+}

@@ -1,0 +1,26 @@
+{
+  "name": "halden",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Halden Coffee Roasters, a concept coffee e-commerce site by Amirreza Ashab",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "build:fast": "node scripts/build.ts --no-prerender",
+    "typecheck": "tsc -p tsconfig.json && tsc -p scripts/tsconfig.json",
+    "preview": "node scripts/serve.ts dist 8080",
+    "audit": "node scripts/audit.ts",
+    "test:smoke": "node tests/smoke.ts",
+    "test:a11y": "node tests/a11y.ts http://127.0.0.1:8080/halden/",
+    "test:inp": "node tests/inp.ts http://127.0.0.1:8080/halden/",
+    "test:browsers": "node tests/browsers.ts http://127.0.0.1:8080/halden/",
+    "budget": "node scripts/budget.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.3",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "typescript": "6.0.3"
+  }
+}

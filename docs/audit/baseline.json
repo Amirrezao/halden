@@ -1,0 +1,1091 @@
+{
+ "base": "http://127.0.0.1:8080/halden/",
+ "runs": 3,
+ "date": "2026-12-06T01:10:03.421Z",
+ "pages": {
+  "home": {
+   "mobile": [
+    {
+     "fcp": 988,
+     "lcp": 4924,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 32,
+     "loadMs": 8373,
+     "reqs": 10,
+     "byType": {
+      "Document": 43013,
+      "Image": 943274,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 67.52176066803482,
+     "jsUnusedPct": 58.82000080750751
+    },
+    {
+     "fcp": 900,
+     "lcp": 5016,
+     "cls": 0,
+     "tbt": 28,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 8369,
+     "reqs": 10,
+     "byType": {
+      "Document": 43013,
+      "Image": 943274,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 67.52176066803482,
+     "jsUnusedPct": 58.82000080750751
+    },
+    {
+     "fcp": 924,
+     "lcp": 5012,
+     "cls": 0,
+     "tbt": 27,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 8377,
+     "reqs": 10,
+     "byType": {
+      "Document": 43013,
+      "Image": 943274,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 67.52176066803482,
+     "jsUnusedPct": 58.82000080750751
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 200,
+     "lcp": 200,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 2619,
+     "reqs": 10,
+     "byType": {
+      "Document": 43013,
+      "Image": 943274,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 67.09008562734414,
+     "jsUnusedPct": 58.82000080750751
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 924,
+    "lcp": 5012,
+    "cls": 0,
+    "tbt": 27,
+    "maxEvent": 24,
+    "loadMs": 8373
+   }
+  },
+  "shop": {
+   "mobile": [
+    {
+     "fcp": 756,
+     "lcp": 756,
+     "cls": 0,
+     "tbt": 15,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 7371,
+     "reqs": 9,
+     "byType": {
+      "Document": 35739,
+      "Stylesheet": 28450,
+      "Image": 731781,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.56874955771,
+     "jsUnusedPct": 67.08657057327265
+    },
+    {
+     "fcp": 652,
+     "lcp": 652,
+     "cls": 0,
+     "tbt": 44,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 7341,
+     "reqs": 9,
+     "byType": {
+      "Document": 35739,
+      "Stylesheet": 28450,
+      "Image": 731781,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.56874955771,
+     "jsUnusedPct": 67.08657057327265
+    },
+    {
+     "fcp": 680,
+     "lcp": 680,
+     "cls": 0,
+     "tbt": 8,
+     "longTasks": 2,
+     "maxEvent": 32,
+     "loadMs": 7361,
+     "reqs": 9,
+     "byType": {
+      "Document": 35739,
+      "Stylesheet": 28450,
+      "Image": 731781,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.56874955771,
+     "jsUnusedPct": 67.08657057327265
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 144,
+     "lcp": 212,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 16,
+     "loadMs": 2618,
+     "reqs": 9,
+     "byType": {
+      "Document": 35739,
+      "Stylesheet": 28450,
+      "Script": 173569,
+      "Image": 731781
+     },
+     "errors": [],
+     "cssUnusedPct": 75.3697544405916,
+     "jsUnusedPct": 67.08657057327265
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 680,
+    "lcp": 680,
+    "cls": 0,
+    "tbt": 15,
+    "maxEvent": 16,
+    "loadMs": 7361
+   }
+  },
+  "product_guji": {
+   "mobile": [
+    {
+     "fcp": 824,
+     "lcp": 2116,
+     "cls": 0,
+     "tbt": 7,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 4795,
+     "reqs": 5,
+     "byType": {
+      "Document": 36694,
+      "Image": 183503,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.2173002716686
+    },
+    {
+     "fcp": 800,
+     "lcp": 2084,
+     "cls": 0,
+     "tbt": 36,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 4777,
+     "reqs": 5,
+     "byType": {
+      "Document": 36694,
+      "Image": 183503,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.2173002716686
+    },
+    {
+     "fcp": 860,
+     "lcp": 2100,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 24,
+     "loadMs": 4757,
+     "reqs": 5,
+     "byType": {
+      "Document": 36694,
+      "Image": 183503,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.2173002716686
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 148,
+     "lcp": 164,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 24,
+     "loadMs": 2592,
+     "reqs": 5,
+     "byType": {
+      "Document": 36694,
+      "Stylesheet": 28450,
+      "Image": 183503,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.10169131696271,
+     "jsUnusedPct": 62.2173002716686
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 824,
+    "lcp": 2100,
+    "cls": 0,
+    "tbt": 7,
+    "maxEvent": 24,
+    "loadMs": 4777
+   }
+  },
+  "product_huila": {
+   "mobile": [
+    {
+     "fcp": 860,
+     "lcp": 1640,
+     "cls": 0,
+     "tbt": 33,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 4562,
+     "reqs": 5,
+     "byType": {
+      "Document": 36236,
+      "Image": 135609,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.88719835821952,
+     "jsUnusedPct": 62.22191460031262
+    },
+    {
+     "fcp": 796,
+     "lcp": 1612,
+     "cls": 0,
+     "tbt": 51,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 4571,
+     "reqs": 5,
+     "byType": {
+      "Document": 36236,
+      "Image": 135609,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.88719835821952,
+     "jsUnusedPct": 62.22191460031262
+    },
+    {
+     "fcp": 828,
+     "lcp": 1672,
+     "cls": 0,
+     "tbt": 4,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 4562,
+     "reqs": 5,
+     "byType": {
+      "Document": 36236,
+      "Image": 135609,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.88719835821952,
+     "jsUnusedPct": 62.22191460031262
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 148,
+     "lcp": 160,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 16,
+     "loadMs": 2599,
+     "reqs": 5,
+     "byType": {
+      "Document": 36236,
+      "Image": 135609,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.11584459698534,
+     "jsUnusedPct": 62.22191460031262
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 828,
+    "lcp": 1640,
+    "cls": 0,
+    "tbt": 33,
+    "maxEvent": 16,
+    "loadMs": 4562
+   }
+  },
+  "product_nyeri": {
+   "mobile": [
+    {
+     "fcp": 812,
+     "lcp": 1812,
+     "cls": 0,
+     "tbt": 39,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 4663,
+     "reqs": 5,
+     "byType": {
+      "Document": 36372,
+      "Stylesheet": 28450,
+      "Image": 155676,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.90135163824216,
+     "jsUnusedPct": 62.2173002716686
+    },
+    {
+     "fcp": 800,
+     "lcp": 1840,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 4631,
+     "reqs": 5,
+     "byType": {
+      "Document": 36372,
+      "Stylesheet": 28450,
+      "Image": 155676,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.90135163824216,
+     "jsUnusedPct": 62.2173002716686
+    },
+    {
+     "fcp": 816,
+     "lcp": 1836,
+     "cls": 0,
+     "tbt": 32,
+     "longTasks": 2,
+     "maxEvent": 32,
+     "loadMs": 4664,
+     "reqs": 5,
+     "byType": {
+      "Document": 36372,
+      "Image": 155676,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.90135163824216,
+     "jsUnusedPct": 62.2173002716686
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 144,
+     "lcp": 144,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 16,
+     "loadMs": 2587,
+     "reqs": 5,
+     "byType": {
+      "Document": 36372,
+      "Stylesheet": 28450,
+      "Image": 155676,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.12999787700801,
+     "jsUnusedPct": 62.2173002716686
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 812,
+    "lcp": 1836,
+    "cls": 0,
+    "tbt": 32,
+    "maxEvent": 24,
+    "loadMs": 4663
+   }
+  },
+  "product_minas": {
+   "mobile": [
+    {
+     "fcp": 808,
+     "lcp": 1688,
+     "cls": 0,
+     "tbt": 46,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 4600,
+     "reqs": 5,
+     "byType": {
+      "Document": 36403,
+      "Image": 141534,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.57433395049979
+    },
+    {
+     "fcp": 868,
+     "lcp": 1716,
+     "cls": 0,
+     "tbt": 8,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 4584,
+     "reqs": 5,
+     "byType": {
+      "Document": 36403,
+      "Image": 141534,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.57433395049979
+    },
+    {
+     "fcp": 824,
+     "lcp": 1692,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 2,
+     "maxEvent": 32,
+     "loadMs": 4564,
+     "reqs": 5,
+     "byType": {
+      "Document": 36403,
+      "Image": 141534,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.87304507819688,
+     "jsUnusedPct": 62.57433395049979
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 136,
+     "lcp": 148,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 24,
+     "loadMs": 2591,
+     "reqs": 5,
+     "byType": {
+      "Document": 36403,
+      "Image": 141534,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.10169131696271,
+     "jsUnusedPct": 62.57433395049979
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 824,
+    "lcp": 1692,
+    "cls": 0,
+    "tbt": 8,
+    "maxEvent": 16,
+    "loadMs": 4584
+   }
+  },
+  "brew": {
+   "mobile": [
+    {
+     "fcp": 700,
+     "lcp": 1944,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 4416,
+     "reqs": 4,
+     "byType": {
+      "Document": 15400,
+      "Stylesheet": 28450,
+      "Image": 123278,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 83.13990517302385,
+     "jsUnusedPct": 68.217081091058
+    },
+    {
+     "fcp": 732,
+     "lcp": 1972,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 4431,
+     "reqs": 4,
+     "byType": {
+      "Document": 15400,
+      "Stylesheet": 28450,
+      "Image": 123278,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 83.13990517302385,
+     "jsUnusedPct": 68.217081091058
+    },
+    {
+     "fcp": 692,
+     "lcp": 1948,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 4411,
+     "reqs": 4,
+     "byType": {
+      "Document": 15400,
+      "Stylesheet": 28450,
+      "Image": 123278,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 83.13990517302385,
+     "jsUnusedPct": 68.217081091058
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 152,
+     "lcp": 224,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 24,
+     "loadMs": 2587,
+     "reqs": 4,
+     "byType": {
+      "Document": 15400,
+      "Stylesheet": 28450,
+      "Script": 173569,
+      "Image": 123278
+     },
+     "errors": [],
+     "cssUnusedPct": 84.4066237350506,
+     "jsUnusedPct": 68.217081091058
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 700,
+    "lcp": 1948,
+    "cls": 0,
+    "tbt": 0,
+    "maxEvent": 16,
+    "loadMs": 4416
+   }
+  },
+  "about": {
+   "mobile": [
+    {
+     "fcp": 644,
+     "lcp": 4272,
+     "cls": 0,
+     "tbt": 7,
+     "longTasks": 2,
+     "maxEvent": 16,
+     "loadMs": 7335,
+     "reqs": 9,
+     "byType": {
+      "Document": 44625,
+      "Stylesheet": 28450,
+      "Image": 722683,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.38829523742127,
+     "jsUnusedPct": 68.18708795487187
+    },
+    {
+     "fcp": 632,
+     "lcp": 4300,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 7338,
+     "reqs": 9,
+     "byType": {
+      "Document": 44625,
+      "Stylesheet": 28450,
+      "Image": 722683,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.38829523742127,
+     "jsUnusedPct": 68.18708795487187
+    },
+    {
+     "fcp": 628,
+     "lcp": 4328,
+     "cls": 0,
+     "tbt": 14,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 7332,
+     "reqs": 9,
+     "byType": {
+      "Document": 44625,
+      "Stylesheet": 28450,
+      "Image": 722683,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 73.38829523742127,
+     "jsUnusedPct": 68.18708795487187
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 116,
+     "lcp": 192,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 16,
+     "loadMs": 2620,
+     "reqs": 9,
+     "byType": {
+      "Document": 44625,
+      "Stylesheet": 28450,
+      "Script": 173569,
+      "Image": 560377
+     },
+     "errors": [],
+     "cssUnusedPct": 76.02434364163895,
+     "jsUnusedPct": 68.18708795487187
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 632,
+    "lcp": 4300,
+    "cls": 0,
+    "tbt": 7,
+    "maxEvent": 16,
+    "loadMs": 7335
+   }
+  },
+  "account": {
+   "mobile": [
+    {
+     "fcp": 712,
+     "lcp": 3896,
+     "cls": 0,
+     "tbt": 20,
+     "longTasks": 2,
+     "maxEvent": 24,
+     "loadMs": 6338,
+     "reqs": 8,
+     "byType": {
+      "Document": 23553,
+      "Stylesheet": 28450,
+      "Image": 520256,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 75.0866888401387,
+     "jsUnusedPct": 65.679200336846
+    },
+    {
+     "fcp": 712,
+     "lcp": 3872,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 6328,
+     "reqs": 8,
+     "byType": {
+      "Document": 23553,
+      "Stylesheet": 28450,
+      "Image": 520256,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 75.0866888401387,
+     "jsUnusedPct": 65.679200336846
+    },
+    {
+     "fcp": 708,
+     "lcp": 3872,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 24,
+     "loadMs": 6336,
+     "reqs": 8,
+     "byType": {
+      "Document": 23553,
+      "Stylesheet": 28450,
+      "Image": 520256,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 75.0866888401387,
+     "jsUnusedPct": 65.679200336846
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 124,
+     "lcp": 172,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 0,
+     "loadMs": 2609,
+     "reqs": 8,
+     "byType": {
+      "Document": 23553,
+      "Stylesheet": 28450,
+      "Script": 173569,
+      "Image": 520256
+     },
+     "errors": [],
+     "cssUnusedPct": 77.25567900360909,
+     "jsUnusedPct": 65.679200336846
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 712,
+    "lcp": 3872,
+    "cls": 0,
+    "tbt": 0,
+    "maxEvent": 24,
+    "loadMs": 6336
+   }
+  },
+  "roast": {
+   "mobile": [
+    {
+     "fcp": 700,
+     "lcp": 700,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 0,
+     "loadMs": 3872,
+     "reqs": 3,
+     "byType": {
+      "Document": 10657,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 85.77949189724718,
+     "jsUnusedPct": 71.14025828704585
+    },
+    {
+     "fcp": 740,
+     "lcp": 740,
+     "cls": 0,
+     "tbt": 5,
+     "longTasks": 2,
+     "maxEvent": 32,
+     "loadMs": 3898,
+     "reqs": 3,
+     "byType": {
+      "Document": 10657,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 85.77949189724718,
+     "jsUnusedPct": 71.14025828704585
+    },
+    {
+     "fcp": 716,
+     "lcp": 716,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 0,
+     "loadMs": 3866,
+     "reqs": 3,
+     "byType": {
+      "Document": 10657,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 85.77949189724718,
+     "jsUnusedPct": 71.14025828704585
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 84,
+     "lcp": 84,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 24,
+     "loadMs": 2562,
+     "reqs": 3,
+     "byType": {
+      "Document": 10657,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 87.04621045927394,
+     "jsUnusedPct": 71.14025828704585
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 716,
+    "lcp": 716,
+    "cls": 0,
+    "tbt": 0,
+    "maxEvent": 0,
+    "loadMs": 3872
+   }
+  },
+  "bag": {
+   "mobile": [
+    {
+     "fcp": 684,
+     "lcp": 684,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 5223,
+     "reqs": 6,
+     "byType": {
+      "Document": 11567,
+      "Stylesheet": 28450,
+      "Image": 293015,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 82.38624301181798,
+     "jsUnusedPct": 69.42430482255023
+    },
+    {
+     "fcp": 692,
+     "lcp": 692,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 0,
+     "loadMs": 5237,
+     "reqs": 6,
+     "byType": {
+      "Document": 11567,
+      "Stylesheet": 28450,
+      "Image": 293015,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 82.38624301181798,
+     "jsUnusedPct": 69.42430482255023
+    },
+    {
+     "fcp": 728,
+     "lcp": 728,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 5232,
+     "reqs": 6,
+     "byType": {
+      "Document": 11567,
+      "Stylesheet": 28450,
+      "Image": 293015,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 82.38624301181798,
+     "jsUnusedPct": 69.42430482255023
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 96,
+     "lcp": 164,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 0,
+     "loadMs": 2595,
+     "reqs": 6,
+     "byType": {
+      "Document": 11567,
+      "Stylesheet": 28450,
+      "Script": 173569,
+      "Image": 293015
+     },
+     "errors": [],
+     "cssUnusedPct": 83.65296157384475,
+     "jsUnusedPct": 69.42430482255023
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 692,
+    "lcp": 692,
+    "cls": 0,
+    "tbt": 0,
+    "maxEvent": 16,
+    "loadMs": 5232
+   }
+  },
+  "notfound": {
+   "mobile": [
+    {
+     "fcp": 720,
+     "lcp": 720,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 40,
+     "loadMs": 3863,
+     "reqs": 3,
+     "byType": {
+      "Document": 10105,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 86.54376901847003,
+     "jsUnusedPct": 71.01740178689877
+    },
+    {
+     "fcp": 728,
+     "lcp": 728,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 3883,
+     "reqs": 3,
+     "byType": {
+      "Document": 10105,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 86.54376901847003,
+     "jsUnusedPct": 71.01740178689877
+    },
+    {
+     "fcp": 704,
+     "lcp": 704,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 1,
+     "maxEvent": 16,
+     "loadMs": 3855,
+     "reqs": 3,
+     "byType": {
+      "Document": 10105,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 86.54376901847003,
+     "jsUnusedPct": 71.01740178689877
+    }
+   ],
+   "desktop": [
+    {
+     "fcp": 108,
+     "lcp": 108,
+     "cls": 0,
+     "tbt": 0,
+     "longTasks": 0,
+     "maxEvent": 40,
+     "loadMs": 2558,
+     "reqs": 3,
+     "byType": {
+      "Document": 10105,
+      "Stylesheet": 28450,
+      "Script": 173569
+     },
+     "errors": [],
+     "cssUnusedPct": 87.81048758049678,
+     "jsUnusedPct": 71.01740178689877
+    }
+   ],
+   "a11y": [],
+   "mobileMedian": {
+    "fcp": 720,
+    "lcp": 720,
+    "cls": 0,
+    "tbt": 0,
+    "maxEvent": 16,
+    "loadMs": 3863
+   }
+  }
+ }
+}

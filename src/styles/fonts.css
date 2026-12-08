@@ -1,0 +1,135 @@
+/*
+ * Type: three families, each followed in its stack by a metric-matched fallback face.
+ *
+ * A fallback face is a local system font (Arial, Times New Roman, Courier New, or their
+ * metric-compatible clones Liberation, Arimo, Tinos, Cousine) scaled with size-adjust so a
+ * line of text takes the same width as the web font, and given the web font's vertical
+ * metrics with ascent/descent/line-gap-override. When the web font arrives and swaps in,
+ * lines keep their breaks and boxes keep their heights, so the swap does not shift layout.
+ *
+ * size-adjust is the ratio of average glyph advances, weighted by how often each character
+ * appears in the site's own copy (all prerendered pages). The overrides are the web font's
+ * metric divided by unitsPerEm, divided again by size-adjust, since the browser applies the
+ * overrides to the already scaled font. Safari reads size-adjust but ignores the overrides.
+ */
+
+/* All three families are served from this site, so a page makes no request to another
+   server for its type (nothing about the visitor reaches a font host). Each file is a Latin
+   subset without hinting, in WOFF2.
+
+   Bricolage Grotesque is one variable file (about 85 KB) for every weight from 400 to 800
+   and every optical size from 12 to 96: headings get the tighter display cut and body text
+   the sturdier text cut automatically (font-optical-sizing: auto). Its width axis is fixed
+   at normal, since the site never changes it. DM Mono uses two static files of about 9 KB.
+   Instrument Serif is about 17 KB per style instead of 70 KB as TTF. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2197, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-regular-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2197, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/dm-mono-medium-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2197, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-regular-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Bricolage Grotesque (unitsPerEm 1000, ascent 930, descent 270, line gap 0). Regular and
+   bold are measured separately against Arial and Arial Bold, so 600 to 800 weight headings
+   and buttons get their own width match. */
+@font-face {
+  font-family: "Bricolage Grotesque Fallback";
+  font-weight: 100 549;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo");
+  size-adjust: 103.89%;
+  ascent-override: 89.52%;
+  descent-override: 25.99%;
+  line-gap-override: 0%;
+}
+/* 600 is the site's most used UI weight. The web font is variable, so its 600 width is
+   taken two thirds of the way from the regular to the bold measurement. */
+@font-face {
+  font-family: "Bricolage Grotesque Fallback";
+  font-weight: 550 649;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Arimo Bold");
+  size-adjust: 99.82%;
+  ascent-override: 93.17%;
+  descent-override: 27.05%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Bricolage Grotesque Fallback";
+  font-weight: 650 900;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Arimo Bold");
+  size-adjust: 101.04%;
+  ascent-override: 92.05%;
+  descent-override: 26.72%;
+  line-gap-override: 0%;
+}
+
+/* Instrument Serif (unitsPerEm 1000, ascent 990, descent 310). It is a narrow face, so
+   Times New Roman is scaled down by about 15 percent. */
+@font-face {
+  font-family: "Instrument Serif Fallback";
+  font-style: normal;
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Tinos");
+  size-adjust: 81.96%;
+  ascent-override: 120.79%;
+  descent-override: 37.82%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Serif Fallback";
+  font-style: italic;
+  src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT"), local("Liberation Serif Italic"), local("Tinos Italic");
+  size-adjust: 85.87%;
+  ascent-override: 115.29%;
+  descent-override: 36.10%;
+  line-gap-override: 0%;
+}
+
+/* DM Mono (unitsPerEm 1000, ascent 992, descent 310). Both it and Courier New advance 600
+   units per glyph, so only the vertical metrics need matching; mono text here is upper case. */
+@font-face {
+  font-family: "DM Mono Fallback";
+  src: local("Courier New"), local("CourierNewPSMT"), local("Liberation Mono"), local("Cousine");
+  size-adjust: 99.98%;
+  ascent-override: 99.22%;
+  descent-override: 31.01%;
+  line-gap-override: 0%;
+}
+
+:root {
+  --font-sans: "Bricolage Grotesque", "Bricolage Grotesque Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", "Instrument Serif Fallback", "Times New Roman", serif;
+  --font-mono: "DM Mono", "DM Mono Fallback", ui-monospace, Menlo, monospace;
+}

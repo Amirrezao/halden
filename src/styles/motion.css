@@ -1,0 +1,37 @@
+/*
+ * Motion tokens. Every transition and animation takes its duration and easing from here,
+ * so the site moves with one rhythm and one feel.
+ *
+ * Durations grow with the size of what moves: colour changes are quickest, whole pages
+ * and big images take longest. Easings say what kind of movement it is: "out" for things
+ * arriving and settling, "in-out" for things that travel, "spring" for small rewards.
+ *
+ * --move scales every movement distance. Reduced motion sets it to 0, so slides and lifts
+ * become plain fades instead of vanishing, and nothing on the page has to know why.
+ */
+:root {
+  --dur-quick: 200ms;    /* colour, background, small icon nudges */
+  --dur-short: 250ms;    /* button lift, overlay fade */
+  --dur-medium: 350ms;   /* theme change, dialog rise, carousel step */
+  --dur-long: 450ms;     /* page entrance, bag counter bump */
+  --dur-slow: 600ms;     /* product photo morphing into the product page */
+  --dur-signal: 1.5s;    /* "you came back here" ring */
+  --dur-draw: 1.8s;      /* roast curve drawing itself */
+
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-in-out: cubic-bezier(.4, 0, .2, 1);
+  --ease-soft: ease;
+  /* A damped spring (16% overshoot), sampled into linear() stops; older browsers keep a
+     cubic-bezier with a similar overshoot. */
+  --ease-spring: cubic-bezier(.3, 1.6, .5, 1);
+
+  --move: 1;
+}
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --ease-spring: linear(0, 0.006 1%, 0.034 2.5%, 0.083 4%, 0.147 5.5%, 0.277 8%, 0.715 15.5%, 0.841 18%, 0.928 20%, 1 22%, 1.071 24.5%, 1.112 26.5%, 1.145 29%, 1.163 32.5%, 1.155 36%, 1.131 39.5%, 1.018 52%, 0.992 56.5%, 0.978 61%, 0.974 68.5%, 0.999 87%, 1);
+  }
+}
+:root.motion-reduce {
+  --move: 0;
+}
