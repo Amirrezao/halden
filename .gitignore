@@ -1,0 +1,7 @@
+node_modules/
+dist/
+audit-output/
+*.log
+.DS_Store
+reports/
+browser-output/
